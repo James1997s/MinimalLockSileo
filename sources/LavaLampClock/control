@@ -1,0 +1,9 @@
+Package: com.manus.lavalampclock
+Name: Lava Lamp Clock
+Version: 0.2.1
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Professional 1980s lava-lamp digital clock for the iOS 15 rootless lock screen

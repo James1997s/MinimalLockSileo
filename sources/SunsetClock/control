@@ -1,0 +1,9 @@
+Package: com.manus.sunsetclock
+Name: Sunset Horizon Clock
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Layered sunset clock with warm horizon gradients and evening typography

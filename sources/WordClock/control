@@ -1,0 +1,9 @@
+Package: com.manus.wordclock
+Name: Editorial Word Clock
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Elegant word-based clock with native typography and UK time

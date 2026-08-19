@@ -1,0 +1,9 @@
+Package: com.manus.mousehandsclock
+Name: Mouse Hands Clock
+Version: 0.1.4
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Native mouse-character lock-screen clock with arms as live clock hands

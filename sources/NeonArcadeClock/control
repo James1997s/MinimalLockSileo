@@ -1,0 +1,9 @@
+Package: com.manus.neonarcadeclock
+Name: Neon Arcade Clock
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Retro arcade clock with neon cabinet styling and game-era accents

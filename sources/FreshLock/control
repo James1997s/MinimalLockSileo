@@ -1,0 +1,8 @@
+Package: com.manus.freshlock
+Name: FreshLock
+Version: 0.1.4
+Architecture: iphoneos-arm64
+Description: Simple configurable lock-screen weather display
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks

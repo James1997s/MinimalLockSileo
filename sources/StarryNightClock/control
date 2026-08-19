@@ -1,0 +1,9 @@
+Package: com.manus.starrynightclock
+Name: Starfield Night Watch
+Version: 0.3.1
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Creative celestial clock with constellations, orbit lines, moonlight, and live UK time

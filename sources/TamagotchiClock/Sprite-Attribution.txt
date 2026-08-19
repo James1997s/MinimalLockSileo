@@ -1,0 +1,8 @@
+TamagotchiClock sprite attribution
+
+Sprite source: Kenney 1-Bit Pack
+Official page: https://kenney.nl/assets/1-bit-pack
+Download archive: https://kenney.nl/media/pages/assets/1-bit-pack/aa867a1f37-1677578516/kenney_1-bit-pack.zip
+License: Creative Commons CC0 1.0 Universal / public domain dedication.
+
+The bundled pet_sprite.png is a 16x16 crop from the pack's colored-transparent tilesheet. It is bundled locally and is not fetched from the network at runtime.

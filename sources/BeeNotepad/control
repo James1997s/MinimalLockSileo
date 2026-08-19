@@ -1,0 +1,9 @@
+Package: com.manus.beenotepad
+Name: Bee Notepad
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Native bee-themed note panel below the stock iOS lock-screen clock

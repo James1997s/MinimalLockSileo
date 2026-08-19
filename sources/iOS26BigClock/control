@@ -1,0 +1,9 @@
+Package: com.manus.ios26bigclock
+Name: iOS 26 Big Text Clock
+Version: 0.1.4
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Native iOS-26-inspired large-text lock-screen clock

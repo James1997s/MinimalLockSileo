@@ -1,0 +1,9 @@
+Package: com.manus.lockscreenthemer
+Name: LockScreenThemer
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), preferenceloader
+Description: Interactive iOS 15 lock-screen clock and wallpaper themer with 30 fonts

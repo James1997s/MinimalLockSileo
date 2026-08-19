@@ -1,0 +1,9 @@
+Package: com.manus.minimallockfork
+Name: MinimalLock Fork
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Description: Licensed old-lockscreen fork with cyan date accent for iOS 15
+Conflicts: com.manus.minimallock
+Maintainer: Manus AI
+Author: Manus AI
+Section: Tweaks
